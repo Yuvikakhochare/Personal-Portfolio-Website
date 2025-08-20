@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yuvika Khochare • Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#7a19ff;         /* primary purple */
+      --brand-2:#b035ff;       /* secondary purple */
+      --ink:#1f2937;           /* dark text */
+      --muted:#6b7280;         /* muted text */
+      --bg:#f5f6fb;            /* page background */
+      --card:#ffffff;          /* card background */
+      --pill:#f3e9ff;          /* soft pill background */
+      --shadow:0 10px 20px rgba(31,41,55,.06),0 2px 6px rgba(31,41,55,.04);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial; color:var(--ink); background:var(--bg)}
+
+    /* Topbar */
+    .topbar{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #eee}
+    .nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:22px;padding:14px 20px}
+    .brand{font-weight:700;letter-spacing:.8px;color:#4c1d95;text-decoration:none}
+    .brand span{background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .links{margin-left:auto;display:flex;gap:22px}
+    .links a{color:var(--ink);text-decoration:none;font-weight:500;opacity:.85}
+    .links a:hover,.links a.active{color:var(--brand)}
+
+    /* Hero */
+    .hero{background:linear-gradient(180deg,var(--brand) 0%, var(--brand-2) 100%);color:#fff}
+    .hero .wrap{max-width:1100px;margin:auto;padding:56px 20px 70px}
+    .tagline{background:rgba(255,255,255,.15);display:inline-block;padding:12px 18px;border-radius:999px;backdrop-filter:blur(6px)}
+    .title{margin:14px 0 0;font-size:28px;font-weight:600}
+
+    /* Sections */
+    section{max-width:1100px;margin:0 auto;padding:48px 20px}
+    h2{font-size:24px;margin:0 0 20px;position:relative;text-align:center}
+    h2::after{content:"";display:block;width:50px;height:3px;background:var(--brand);margin:10px auto 0;border-radius:999px}
+
+    .about{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+    .about p{margin:0 0 10px;color:var(--muted)}
+
+    /* Pills */
+    .pillset{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+    .pill{background:var(--pill);border:1px solid #e9d8ff;color:#4c1d95;padding:10px 14px;border-radius:999px;font-size:14px;font-weight:600}
+
+    /* Project list */
+    .list{display:grid;gap:14px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+    .card a{color:var(--brand);text-decoration:none;font-weight:600}
+    .card p{margin:6px 0 0;color:var(--muted)}
+
+    /* Two column helper */
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+
+    /* Footer */
+    footer{background:#111827;color:#cbd5e1;margin-top:30px}
+    .foot{max-width:1100px;margin:auto;padding:26px 20px;display:flex;align-items:center;justify-content:space-between}
+    .contact a{color:#e9d5ff;text-decoration:none}
+
+    /* Utilities */
+    ul{padding-left:18px;margin:0;color:var(--muted)}
+    .mt-6{margin-top:24px}
+
+    /* Mobile */
+    @media (max-width:860px){
+      .grid-2{grid-template-columns:1fr}
+      .links{display:none}
+      .title{font-size:22px}
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <nav class="nav">
+      <a class="brand" href="#top"><span>YUVIKA KHOCHARE</span></a>
+      <div class="links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#internship">Internship</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div class="tagline">Seeking a Data Analyst role to apply my skills in data cleaning, analysis, and visualization to support data‑driven decisions and business growth.</div>
+      <h1 class="title">Hi, I'm <strong>Yuvika</strong> — B.Tech Data Science student at DY Patil COET.</h1>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+      <p>B.Tech Data Science student at DY Patil College of Engineering and Technology with a CGPA of 7.91, passionate about technology, problem solving, and creating impactful solutions.</p>
+      <p><strong>Languages:</strong> English, Hindi, Marathi</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid-2">
+      <div>
+        <div class="pillset">
+          <span class="pill">C++</span>
+          <span class="pill">Python</span>
+          <span class="pill">Java</span>
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">SQL</span>
+        </div>
+      </div>
+      <div>
+        <div class="pillset">
+          <span class="pill">Problem‑Solving</span>
+          <span class="pill">Communication</span>
+          <span class="pill">Teamwork</span>
+          <span class="pill">Active Listening</span>
+          <span class="pill">Time Management</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="list">
+      <div class="card">
+        <a href="#">Generate Electricity from Sunlight</a>
+        <p>A solar power system that captures sunlight using photovoltaic panels and converts it into electrical energy. It provides a clean, renewable, and sustainable source of electricity for everyday use.</p>
+      </div>
+      <div class="card">
+        <a href="#">Smart Dustbin using Sensor</a>
+        <p>A Smart Dustbin uses sensors (like ultrasonic or infrared) to detect waste and automatically open the lid for hygienic disposal. It helps promote cleanliness, reduces human contact with garbage, and can also track bin capacity for efficient waste management.</p>
+      </div>
+      <div class="card">
+        <a href="#">Health Monitoring Bracelet</a>
+        <p>Wearable device with sensors to track heart rate, temperature, and activity, providing real-time health alerts.</p>
+      </div>
+      <div class="card">
+        <a href="#">Voice Controlled Home Automation</a>
+        <p>System that allows users to control lights, fans, and appliances using voice commands for convenience and energy efficiency.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internship & Activities -->
+  <section id="internship">
+    <h2>Internship</h2>
+    <div class="grid-2">
+      <div class="card">
+        <ul>
+          <li>Cohort 9 – Data Science Master (Virtual)</li>
+          <li>Cohort 10 – Google AI/ML (Virtual)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 8px">Activities</h3>
+        <ul>
+          <li>National Service Scheme (NSS) Volunteer — community service projects, awareness campaigns, and social initiatives.</li>
+          <li> Volunteer of Google Developer Group - organize 24 hrs Hackathon.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="grid-2">
+      <div class="card">
+        <p><strong>Email:</strong> khochareyuvika6@gmail.com</p>
+        <p><strong>Phone:</strong> +91 8766655189</p>
+        <p><strong>LinkedIn:</strong> <a href="www.linkedin.com/in/yuvika-khochare-5b03b7285" target="_blank" rel="noopener">linkedin.com/in/yuvika-khochare</a></p>
+      </div>
+      <div class="card">
+        <p>Open to internships and freelance opportunities in Data Analytics, Python, and frontend development.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot">
+      <div>© <span id="year"></span> Yuvika Khochare. All rights reserved.</div>
+      <div class="contact"><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Highlight active link while scrolling
+    const sections = ['about','skills','projects','internship','contact'].map(id=>document.getElementById(id));
+    const links = [...document.querySelectorAll('.links a')];
+    const byId = id => links.find(a=>a.getAttribute('href')==='#'+id);
+
+    const onScroll = () => {
+      let current = sections[0].id;
+      sections.forEach(sec=>{
+        const top = sec.getBoundingClientRect().top;
+        if(top < window.innerHeight * .35) current = sec.id;
+      });
+      links.forEach(a=>a.classList.remove('active'));
+      byId(current)?.classList.add('active');
+    };
+    document.addEventListener('scroll', onScroll, {passive:true});
+    window.addEventListener('load', onScroll);
+  </script>
+</body>
+</html>
